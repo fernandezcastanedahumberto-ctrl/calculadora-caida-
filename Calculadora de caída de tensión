@@ -1,0 +1,24 @@
+Calculadora de Caída de Tensión
+Tipo de sistema:
+  Monofásico
+  Trifásico
+Material del conductor:
+  Cobre
+  Aluminio
+Tensión nominal (V):
+Longitud del cable (m):
+Corriente (A):
+Caída de tensión permitida (%):
+Tipo de canalización:
+  EMT (Metálico)
+  PVC (Eléctrico)
+  Flexible
+Diámetro del tubo (pulgadas):
+  1/2"
+  3/4"
+  1"
+  1-1/4"
+  1-1/2"
+  2"
+Calcular
+
